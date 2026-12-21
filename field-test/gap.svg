@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 184" role="img" aria-label="Apple plus 8.3, grape minus 13.8 percentage points">
+<rect width="760" height="184" rx="14" fill="#10263a"/>
+<g fill="#f1f5f9" font-family="Arial, sans-serif" font-size="18">
+<text x="26" y="34" font-size="16">Field accuracy difference · ResNet-18 minus MobileNetV3-Small (pp)</text>
+<text x="26" y="83">Apple</text><text x="26" y="134">Grape</text>
+<rect x="435" y="61" width="132.8" height="29" rx="4" fill="#54dbc4"/>
+<rect x="214.2" y="112" width="220.8" height="29" rx="4" fill="#ffba75"/>
+<path d="M435 51V150" stroke="#cbd5e1"/><text x="435" y="171" text-anchor="middle" font-size="14">0</text>
+<text x="580" y="83">+8.3</text><text x="202" y="134" text-anchor="end">−13.8</text>
+</g></svg>
